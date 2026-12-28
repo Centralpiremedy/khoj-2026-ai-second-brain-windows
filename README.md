@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Khoj 2026 logo" width="96"></p>
 <h1 align="center">Khoj 2026</h1>
 <p align="center">Open-source AI second brain that chats with your notes, PDFs and the web, builds custom agents and runs scheduled research, self-hosted on Windows with Docker Desktop</p>
+<p align="center"><b>Khoj 2026 2.0.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-MPL--2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-2.0.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cc/download_khoj-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -25,35 +28,35 @@ On Windows 10/11 the supported path is Docker Desktop with the WSL 2 backend: cr
 
 ## Screenshots
 
-![Khoj web app home screen with the greeting Good evening, Saba, a chat input box and idea chips for Paint, Finance and Automation](screenshots/khoj_web_app_home.jpg)
+![Khoj web app home screen with the greeting Good evening, Saba, a chat input box and idea chips for Paint, Finance and Automation](screenshots/khoj-2026-2.jpg)
 
-![Khoj Agents page listing personas such as Khoj, Health, Marvin, Sage and Teacher with their instruction text](screenshots/khoj_agents.jpg)
+![Khoj Agents page listing personas such as Khoj, Health, Marvin, Sage and Teacher with their instruction text](screenshots/khoj-2026-1.jpg)
 
 <p align="center">
   <a href="https://software-expert.cc/download_khoj-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Chat and search over your own data:** Index Markdown, Org-mode, PDF, Word, Notion pages, GitHub repositories and images, then ask questions with answers grounded in those files and links back to the source chunks. Incremental indexing keeps the collection fresh after the first pass.
-
 - **Research mode you can steer live:** A deep research loop that runs tools in parallel over notes, the web and code, shows its train of thought and accepts follow-up instructions mid-run instead of forcing you to wait for the turn to finish.
-
 - **Custom agents:** Create personas with their own system prompt, knowledge base, chat model and tool list. The Agents page ships ready-made ones for health, teaching, code and more, and each agent is selected per conversation.
-
 - **MCP tool servers:** Model Context Protocol servers are added from the Admin panel, so Khoj can call your own tools during research and chat. A separate computer-operator container sits behind the optional computer profile in Docker Compose.
-
 - **Long-term memory:** Khoj remembers useful context across conversations out of the box in 2.0. Settings lists what it stored so you can review or switch memory off.
-
 - **More models, better reasoning:** Cloud providers (OpenAI, Anthropic, Google Gemini, DeepSeek) and local servers via Ollama, LM Studio, vLLM or any OpenAI-compatible endpoint. Reasoning models get a configurable effort level, separate Fast and Deep model slots and automatic fallbacks when a provider hiccups.
-
 - **Automations and email briefings:** Schedule a prompt weekly or daily and receive the research as an email, through your own SMTP server or Resend. Timezone and location come from your profile.
-
 - **Voice, images and diagrams:** Chat by voice, generate images with aspect-ratio and editing controls, and render Mermaid diagrams inline in chat. Web search covers Exa, Firecrawl v2 and SearXNG.
-
 - **Self-hosted sign-in:** Run in --anonymous-mode for a single user, or turn on multi-user sign-in with email magic links over SMTP, any OpenID Connect provider such as Authentik or Keycloak, or Google OAuth. Web search and code execution stay disabled until you turn them on.
 
-## How it works
+## What's new in 2.0.0
+
+- **Chat and search over your own data**
+- **Research mode you can steer live**
+- **Custom agents**
+- **MCP tool servers**
+
+## How to install
 
 1. Install WSL 2 with wsl --install in PowerShell, restart the machine, then install Docker Desktop and keep the WSL 2 backend selected. On the pip route, install Python 3.11.5 to 3.12 and a PostgreSQL server with the pgvector extension instead.
 2. In a WSL terminal run mkdir ~/.khoj && cd ~/.khoj && wget https://raw.githubusercontent.com/khoj-ai/khoj/master/docker-compose.yml to get the Compose file, then edit it to set KHOJ_ADMIN_PASSWORD (and optionally KHOJ_ADMIN_EMAIL) and one model key such as OPENAI_API_KEY, ANTHROPIC_API_KEY or GEMINI_API_KEY. Uncomment OPENAI_BASE_URL to point at Ollama, LM Studio or vLLM running on the host.
@@ -143,6 +146,14 @@ The docs list 8 GB RAM minimum, 5 GB of disk minimum, and 16 GB of VRAM recommen
 
 </details>
 
+<details>
+<summary>Where can I download Khoj 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Khoj 2026 2.0.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: khoj 2026 free download, khoj 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -150,6 +161,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_khoj-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: khoj 2026 · khoj 2026 free download · khoj 2026 full version · khoj 2026 offline installer · khoj 2026 windows 11 · khoj 2026 windows 10 · khoj 2026 setup · khoj 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
