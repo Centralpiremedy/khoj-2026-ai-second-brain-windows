@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_khoj-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Khoj is an open-source AI assistant for your own notes, documents and the web, maintained by Khoj Inc. at github.com/khoj-ai/khoj. On 28 December 2026 the repository showed 38,556 stars, 2,611 forks and 18 open issues; the first commit is dated 16 August 2021 and the last push 20 December 2026. The current release is 2.0.0, codenamed Branching Banyan, published on 20 December 2026.
@@ -33,7 +33,7 @@ On Windows 10/11 the supported path is Docker Desktop with the WSL 2 backend: cr
 ![Khoj Agents page listing personas such as Khoj, Health, Marvin, Sage and Teacher with their instruction text](screenshots/khoj-2026-1.jpg)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_khoj-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -159,7 +159,7 @@ Use the download button on this page — it opens the Khoj 2026 2.0.0 offline in
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_khoj-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 
