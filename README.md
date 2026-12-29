@@ -38,7 +38,6 @@ On Windows 10/11 the supported path is Docker Desktop with the WSL 2 backend: cr
 
 ## Features
 
-
 - **Chat and search over your own data:** Index Markdown, Org-mode, PDF, Word, Notion pages, GitHub repositories and images, then ask questions with answers grounded in those files and links back to the source chunks. Incremental indexing keeps the collection fresh after the first pass.
 - **Research mode you can steer live:** A deep research loop that runs tools in parallel over notes, the web and code, shows its train of thought and accepts follow-up instructions mid-run instead of forcing you to wait for the turn to finish.
 - **Custom agents:** Create personas with their own system prompt, knowledge base, chat model and tool list. The Agents page ships ready-made ones for health, teaching, code and more, and each agent is selected per conversation.
@@ -153,7 +152,6 @@ Use the download button on this page — it opens the Khoj 2026 2.0.0 offline in
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -161,9 +159,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_khoj-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: khoj 2026 · khoj 2026 free download · khoj 2026 full version · khoj 2026 offline installer · khoj 2026 windows 11 · khoj 2026 windows 10 · khoj 2026 setup · khoj 2026 x64*
 
 ## Credits
 
